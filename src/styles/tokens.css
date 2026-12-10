@@ -1,0 +1,15 @@
+:root {
+  --bg: #F5F3FF;
+  --surface: rgba(255,255,255,0.88);
+  --surfaceAlt: #F7F7F5;
+  --text: #1E293B;
+  --muted: #6B6B6B;
+  --accent: #6C5CE7;
+  --accentAlt: #A29BFE;
+  --border: #E5E5E0;
+  --radius: 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; }
+}
