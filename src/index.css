@@ -1,0 +1,17 @@
+/* NAIROVA_THEME_TOKENS_START */
+:root {
+  --nairova-primary: #6C5CE7;
+  --nairova-accent: #A29BFE;
+  --nairova-bg: #F5F3FF;
+  --nairova-surface: rgba(255,255,255,0.88);
+  --nairova-text: #1E293B;
+  --nairova-radius: 18px;
+  --nairova-font: 'Inter', system-ui, -apple-system, sans-serif;
+}
+body {
+  background-color: var(--nairova-bg);
+  color: var(--nairova-text);
+  font-family: var(--nairova-font);
+}
+/* NAIROVA_THEME_TOKENS_END */
+
